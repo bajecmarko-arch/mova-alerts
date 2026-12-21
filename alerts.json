@@ -1,101 +1,10 @@
 {
-  "data_as_of": "2026-12-17",
-  "generated_at": "2026-12-18T06:00:13",
+  "data_as_of": "2026-12-18",
+  "generated_at": "2026-12-21T06:00:10",
   "scanner_version": "0.3.2",
   "stale_data": false,
   "markets_loaded": 23,
   "load_errors": 0,
   "alerts_today": [],
-  "watch_today": [
-    {
-      "name": "Copper (COMEX)",
-      "group": "metals",
-      "direction": "LONG",
-      "type": "failed",
-      "label": "Failed breakout (reversal)",
-      "grade": "major",
-      "clearance_atr": 0.99,
-      "level_tests_3y": 6,
-      "stop_atr": 2.0,
-      "stop_pct": 6.37,
-      "cfd_notional_for_budget": [
-        15700.0,
-        31400.0
-      ],
-      "risk_per_trade": [
-        1000.0,
-        2000.0
-      ],
-      "account_ccy": "USD",
-      "history_2014": {
-        "alerts": 1562,
-        "per_week": 2.46,
-        "follow_through": 0.301,
-        "random_follow_through": 0.334,
-        "coverage": 0.234,
-        "median_atr_travelled_at_first_alert": 0.8,
-        "median_atr_remaining_after_alert": 9.4
-      }
-    },
-    {
-      "name": "JPY/USD",
-      "group": "fx",
-      "direction": "LONG",
-      "type": "failed",
-      "label": "Failed breakout (reversal)",
-      "grade": "major+",
-      "clearance_atr": 0.46,
-      "level_tests_3y": 2,
-      "stop_atr": 2.0,
-      "stop_pct": 1.11,
-      "cfd_notional_for_budget": [
-        90000.0,
-        179900.0
-      ],
-      "risk_per_trade": [
-        1000.0,
-        2000.0
-      ],
-      "account_ccy": "USD",
-      "history_2014": {
-        "alerts": 1562,
-        "per_week": 2.46,
-        "follow_through": 0.301,
-        "random_follow_through": 0.334,
-        "coverage": 0.234,
-        "median_atr_travelled_at_first_alert": 0.8,
-        "median_atr_remaining_after_alert": 9.4
-      }
-    },
-    {
-      "name": "AUD/USD",
-      "group": "fx",
-      "direction": "LONG",
-      "type": "failed",
-      "label": "Failed breakout (reversal)",
-      "grade": "major",
-      "clearance_atr": 0.1,
-      "level_tests_3y": 5,
-      "stop_atr": 2.0,
-      "stop_pct": 1.79,
-      "cfd_notional_for_budget": [
-        55800.0,
-        111700.0
-      ],
-      "risk_per_trade": [
-        1000.0,
-        2000.0
-      ],
-      "account_ccy": "USD",
-      "history_2014": {
-        "alerts": 1562,
-        "per_week": 2.46,
-        "follow_through": 0.301,
-        "random_follow_through": 0.334,
-        "coverage": 0.234,
-        "median_atr_travelled_at_first_alert": 0.8,
-        "median_atr_remaining_after_alert": 9.4
-      }
-    }
-  ]
+  "watch_today": []
 }
