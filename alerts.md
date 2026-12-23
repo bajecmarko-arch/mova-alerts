@@ -1,4 +1,4 @@
-# Breakout alerts — data as of 2026-12-21
+# Breakout alerts — data as of 2026-12-22
 _23 markets · scanner v0.3.2 · no prices published_
 
 No alerts today.
