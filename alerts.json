@@ -1,8 +1,8 @@
 {
   "data_as_of": "2026-12-24",
-  "generated_at": "2026-12-25T06:00:09",
+  "generated_at": "2026-12-28T06:00:09",
   "scanner_version": "0.3.2",
-  "stale_data": false,
+  "stale_data": true,
   "markets_loaded": 23,
   "load_errors": 0,
   "alerts_today": [],
