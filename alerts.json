@@ -1,10 +1,41 @@
 {
-  "data_as_of": "2026-12-24",
-  "generated_at": "2026-12-28T06:00:09",
+  "data_as_of": "2026-12-28",
+  "generated_at": "2026-12-29T06:00:09",
   "scanner_version": "0.3.2",
-  "stale_data": true,
+  "stale_data": false,
   "markets_loaded": 23,
   "load_errors": 0,
   "alerts_today": [],
-  "watch_today": []
+  "watch_today": [
+    {
+      "name": "JPY/USD",
+      "group": "fx",
+      "direction": "SHORT",
+      "type": "compression",
+      "label": "Compression breakout",
+      "grade": "compression",
+      "clearance_atr": 0.56,
+      "level_tests_3y": 2,
+      "stop_atr": 2.0,
+      "stop_pct": 1.05,
+      "cfd_notional_for_budget": [
+        95700.0,
+        191300.0
+      ],
+      "risk_per_trade": [
+        1000.0,
+        2000.0
+      ],
+      "account_ccy": "USD",
+      "history_2014": {
+        "alerts": 837,
+        "per_week": 1.32,
+        "follow_through": 0.297,
+        "random_follow_through": 0.334,
+        "coverage": 0.313,
+        "median_atr_travelled_at_first_alert": 4.9,
+        "median_atr_remaining_after_alert": 4.8
+      }
+    }
+  ]
 }
